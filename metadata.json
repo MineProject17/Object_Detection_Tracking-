@@ -1,0 +1,6 @@
+{
+  "name": "YOLO SORT Tracking Studio",
+  "description": "An interactive workspace to learn, simulate, and download production-ready Python implementations of YOLO and SORT (Simple Online and Realtime Tracking).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
